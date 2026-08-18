@@ -1,0 +1,492 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #0b1026;
+    color: white;
+
+    font-family: Arial, sans-serif;
+}
+
+
+h1 {
+    font-size: 42px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   SCENES
+========================= */
+
+.scene,
+.scene-two,
+.scene-three,
+.scene-four {
+    display: none;
+
+    text-align: center;
+
+    max-width: 600px;
+    padding: 30px;
+}
+
+
+.scene h2,
+.scene-two h2,
+.scene-three h2,
+.scene-four h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+
+.scene p,
+.scene-two p,
+.scene-three p,
+.scene-four p {
+    font-size: 20px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+
+/* =========================
+   GAME WORLD
+========================= */
+
+.game-world {
+    display: none;
+
+    width: 100%;
+    height: 100vh;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: linear-gradient(#070b20, #18234a);
+}
+
+
+/* =========================
+   LEVEL 1
+========================= */
+
+.level-one {
+    width: 100%;
+    height: 100%;
+
+    position: absolute;
+    inset: 0;
+}
+
+
+.player {
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    object-fit: contain;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 5;
+}
+
+
+.stars {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        radial-gradient(circle, white 1px, transparent 1px),
+        radial-gradient(circle, white 1px, transparent 1px),
+        radial-gradient(circle, white 2px, transparent 2px);
+
+    background-size:
+        120px 120px,
+        180px 180px,
+        250px 250px;
+
+    background-position:
+        20px 30px,
+        80px 100px,
+        140px 60px;
+
+    pointer-events: none;
+}
+
+
+.goal {
+    position: absolute;
+
+    left: 80%;
+    top: 25%;
+
+    font-size: 45px;
+
+    z-index: 2;
+}
+
+
+.story-message {
+    display: none;
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    z-index: 10;
+}
+
+
+/* =========================
+   LEVEL 2
+========================= */
+
+.level-two {
+    display: none;
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(#120b2e, #32184f);
+}
+
+
+.player-two {
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+
+    left: 10%;
+    top: 50%;
+
+    object-fit: contain;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 5;
+}
+
+
+.goal-two {
+    position: absolute;
+
+    left: 80%;
+    top: 50%;
+
+    font-size: 45px;
+
+    z-index: 5;
+}
+
+
+.story-message-two {
+    display: none;
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(0, 0, 0, 0.88);
+
+    z-index: 10;
+}
+
+
+/* =========================
+   LEVEL 3
+   FIREFIGHTER
+========================= */
+
+.level-three {
+    display: none;
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        #140707,
+        #35100b,
+        #160707
+    );
+}
+
+
+/* Fire background */
+
+.fire-background {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 50% 80%,
+            rgba(255, 100, 0, 0.35),
+            transparent 35%
+        );
+
+    pointer-events: none;
+}
+
+
+/* Building */
+
+.building {
+    position: absolute;
+
+    right: 8%;
+    bottom: 12%;
+
+    font-size: 180px;
+
+    filter: grayscale(0.5);
+
+    z-index: 2;
+}
+
+
+/* Fire */
+
+.fire {
+    position: absolute;
+
+    font-size: 55px;
+
+    z-index: 4;
+}
+
+.fire-one {
+    right: 20%;
+    bottom: 28%;
+}
+
+.fire-two {
+    right: 12%;
+    bottom: 40%;
+}
+
+.fire-three {
+    right: 30%;
+    bottom: 20%;
+}
+
+
+/* Smoke */
+
+.smoke {
+    position: absolute;
+
+    font-size: 55px;
+
+    opacity: 0.45;
+
+    z-index: 3;
+}
+
+.smoke-one {
+    right: 18%;
+    top: 15%;
+}
+
+.smoke-two {
+    right: 30%;
+    top: 8%;
+}
+
+.smoke-three {
+    right: 8%;
+    top: 25%;
+}
+
+
+/* Mission title */
+
+.mission-text {
+    position: absolute;
+
+    top: 30px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 28px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    z-index: 6;
+}
+
+
+/* Firefighter goal */
+
+.goal-three {
+    position: absolute;
+
+    right: 18%;
+    top: 50%;
+
+    font-size: 50px;
+
+    z-index: 6;
+}
+
+
+/* Player */
+
+.player-three {
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+
+    left: 10%;
+    top: 50%;
+
+    object-fit: contain;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 7;
+}
+
+
+/* Story message */
+
+.story-message-three {
+    display: none;
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 420px;
+
+    text-align: center;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    z-index: 20;
+}
+
+
+.story-message-three h2 {
+    font-size: 32px;
+}
+
+
+.story-message-three p {
+    font-size: 19px;
+    line-height: 1.6;
+
+    opacity: 0.9;
+}
+ 
+/* =========================
+   FINAL SCENE
+========================= */
+
+.final-scene {
+    display: none;
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 520px;
+    max-width: 80%;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 25px;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.12);
+
+    z-index: 30;
+}
+
+
+.final-scene h2 {
+    font-size: 30px;
+
+    line-height: 1.4;
+
+    margin-bottom: 25px;
+}
+
+
+.final-scene p {
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    opacity: 0.9;
+
+    margin: 18px 0;
+}

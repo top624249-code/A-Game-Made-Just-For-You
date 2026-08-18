@@ -1,0 +1,249 @@
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Game Made Just For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- START SCREEN -->
+
+    <div class="start-screen">
+        <h1>A Game Made Just For You</h1>
+        <p>A little journey, made just for you.</p>
+
+        <button>START</button>
+    </div>
+
+
+    <!-- SCENE 1 -->
+
+    <div class="scene">
+        <h2>Take a breath...</h2>
+        <p>You don't have to figure everything out right now.</p>
+
+        <button id="nextButton">Continue</button>
+    </div>
+
+
+    <!-- SCENE 2 -->
+
+    <div class="scene-two">
+        <h2>Take it one step at a time.</h2>
+        <p>You don't need to know where every step will lead.</p>
+
+        <button id="nextButtonTwo">Continue</button>
+    </div>
+
+
+    <!-- SCENE 3 -->
+
+    <div class="scene-three">
+        <h2>You don't have to be okay right now.</h2>
+        <p>Just take a breath.</p>
+
+        <button id="nextButtonThree">Continue</button>
+    </div>
+
+
+    <!-- SCENE 4 -->
+
+    <div class="scene-four">
+        <h2>You are allowed to have bad days.</h2>
+        <p>Without doubting yourself.</p>
+
+        <button id="nextButtonFour">Continue</button>
+    </div>
+
+
+    <!-- GAME WORLD -->
+
+    <div class="game-world">
+
+
+        <!-- =========================
+             LEVEL 1
+        ========================== -->
+
+        <div class="level-one" id="levelOne">
+
+            <div class="stars"></div>
+
+            <div class="goal">⭐</div>
+
+            <img class="player" src="Firefly.png">
+
+            <div class="story-message" id="storyMessage">
+
+                <h2>Take a breath...</h2>
+
+                <p>
+                    You don't have to figure everything out right now.
+                </p>
+
+                <button id="storyContinue">
+                    Continue
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             LEVEL 2
+        ========================== -->
+
+        <div class="level-two" id="levelTwo">
+
+            <div class="stars"></div>
+
+            <div class="goal-two">⭐</div>
+
+            <img class="player-two" src="Firefly.png">
+
+            <div class="story-message-two" id="storyMessageTwo">
+
+                <h2>
+                    You're doing better than you think.
+                </h2>
+
+                <p>
+                    Keep going. One step at a time.
+                </p>
+
+                <button id="storyContinueTwo">
+                    Continue
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             LEVEL 3 - FIREFIGHTER
+        ========================== -->
+
+        <div class="level-three" id="levelThree">
+
+            <div class="fire-background"></div>
+
+
+            <!-- SMOKE -->
+
+            <div class="smoke smoke-one">☁️</div>
+            <div class="smoke smoke-two">☁️</div>
+            <div class="smoke smoke-three">☁️</div>
+
+
+            <!-- BUILDING -->
+
+            <div class="building">
+                🏢
+            </div>
+
+
+            <!-- FIRE -->
+
+            <div class="fire fire-one">🔥</div>
+            <div class="fire fire-two">🔥</div>
+            <div class="fire fire-three">🔥</div>
+
+
+            <!-- MISSION TITLE -->
+
+            <div class="mission-text">
+                🚨 THE CALL
+            </div>
+
+
+            <!-- GOAL -->
+
+            <div class="goal-three">
+                🧯
+            </div>
+
+
+            <!-- PLAYER -->
+
+            <img class="player-three" src="Firefly.png">
+
+
+            <!-- LEVEL 3 STORY -->
+
+            <div class="story-message-three" id="storyMessageThree">
+
+                <h2>
+                    You made it.
+                </h2>
+
+                <p>
+                    You spend your days running toward the danger,
+                    always trying to keep everyone else safe.
+                </p>
+
+                <p>
+                    But even heroes need someone to remind them
+                    to breathe. ❤️
+                </p>
+
+                <button id="storyContinueThree">
+                    Continue
+                </button>
+
+            </div>
+
+
+            <!-- =========================
+                 FINAL SCENE
+            ========================== -->
+
+            <div class="final-scene" id="finalScene">
+
+                <h2>
+                    And now… no missions. No pressure.
+                </h2>
+
+                <p>
+                    You don't always have to be the strong one.
+                </p>
+
+                <p>
+                    You spend so much of your time being there
+                    for everyone else.
+                </p>
+
+                <p>
+                    So whenever you need it, remember that someone
+                    is always quietly cheering for you.
+                </p>
+
+                <h2>
+                    You made it here.
+                    And I'm glad you did. ❤️
+                </h2>
+
+                <p>
+                    A little game, made just for you.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="game.js"></script>
+
+</body>
+</html>
